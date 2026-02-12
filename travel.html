@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>2 Column Image Grid</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<style>
+    body {
+  margin: 10px;
+  padding: 10px;
+   background: linear-gradient(to right, #c7e9f3, #4bb4e8);
+  font-family: sans-serif;
+  
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 60px;
+  max-width: 600px;
+  margin: auto;
+}
+
+/* Image styling */
+.grid-img {
+  width: 200px;
+  height: 150px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  border-width: 10px;
+  
+}
+
+/* Pop up on hover */
+.grid-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+  z-index: 1;
+
+}
+.container {
+      display: flex;
+      height: 100vh;
+      width:100%;
+      flex-direction: column;
+      align-items: center;
+    }
+    .sidebar{
+       position: absolute;
+       top: 0;
+       left: 0; 
+    }
+    .sidebar img{
+      width: 300px;
+      padding: 20%;
+      margin: 4%;
+    }
+    pre{
+      font-family:cursive;
+      margin: 0%;
+     padding: 0%;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+
+}
+.logout-button {
+  position: fixed;
+      bottom: 60px;
+      right: 50px;
+      padding: 10px 20px;
+      background-color: #f44336;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+      text-decoration: none; /* removes underline if used as link */
+      display: inline-block;
+    }
+
+    .logout-button:hover {
+      background-color: #d32f2f;
+    }
+
+    
+    
+    
+</style>
+<body>
+  <div class="grid-container">
+    <a href="gujarat.html"><img src="img1.jpg" class="grid-img"> GUJARAT</a>
+    <a href="punjab.html"><img src="img2.jpg" class="grid-img">PUNJAB</a>
+    <a href="delhi.html"><img src="img3.jpg" class="grid-img">DELHI</a>
+    <a href="uttarpradesh.html"><img src="img4.jpg" class="grid-img">UTTAR PRADESH</a>
+    <a href="jammu.html"><img src="img5.jpg" class="grid-img">JAMMU AND KASHMIR</a>
+    <a href="goa.html"><img src="img6.jpg" class="grid-img">GOA</a>
+    <a href="rajasthan.html"><img src="img7.jpg" class="grid-img">RAJASTHAN</a>
+    <a href="karnataka.html"><img src="img8.jpg" class="grid-img">KARNATAKA</a>
+    <a href="kerala.html"><img src="img9.jpg" class="grid-img">KERALA</a>
+    <a href="northeast.html"><img src="img10.jpg" class="grid-img">NORTHEAST</a>
+  </div>
+  <div class="container">
+    <!-- Left-side image -->
+    <div class="sidebar">
+      <img src="side.jpg" alt="Left Side Image" height="400px">
+      <pre>             EXPLORE INDIA...!
+      A JOURNEY TO THE SOUL OF HUMANITY</pre>
+    </div>
+    <a href="zindex.html" class="logout-button">Logout</a>
+
+</body>
+</html>
